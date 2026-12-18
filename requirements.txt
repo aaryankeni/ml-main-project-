@@ -1,0 +1,7 @@
+# Tested with Python 3.10, 3.11, 3.13 and 3.14
+streamlit>=1.50,<2
+pandas>=2.2.3,<4
+numpy>=2.0,<3
+scikit-learn>=1.6,<2
+matplotlib>=3.10,<4
+seaborn>=0.13.2,<1
